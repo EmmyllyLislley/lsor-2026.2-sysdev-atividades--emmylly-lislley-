@@ -1,6 +1,6 @@
-Caderno de respostas aula 02
+### Caderno de respostas aula 02
 
-1. Criação dos usuários
+*  **1. Criação dos usuários:*
 Comandos utilizados para criar os quatro usuários:
 sudo adduser fulano
 sudo adduser cicrano
