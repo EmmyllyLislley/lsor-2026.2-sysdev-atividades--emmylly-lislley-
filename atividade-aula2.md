@@ -1,6 +1,6 @@
 ### Caderno de respostas aula 02
 
-*  **1. Criação dos usuários:*
+*1. Criação dos usuários:*
 Comandos utilizados para criar os quatro usuários:
 sudo adduser fulano
 sudo adduser cicrano
@@ -13,7 +13,7 @@ tail -n 4 /etc/passwd
 Os usuários fulano, cicrano, beltrano e novato devem aparecer no arquivo de usuários do sistema.
 
 
-2. Criação do grupo devs
+* **2. Criação do grupo devs*
 Criar o grupo:
 sudo groupadd devs
 
